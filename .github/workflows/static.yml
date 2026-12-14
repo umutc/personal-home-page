@@ -37,7 +37,7 @@ jobs:
       - name: Build site folder
         run: |
           mkdir _site
-          cp -R index.html blog assets robots.txt sitemap.xml llms.txt favicon.ico favicon.svg favicon-48.png favicon-96.png apple-touch-icon.png og.png umut-celik.jpg Umut_Celik_Resume.pdf ea8f0f8641dd7400a340ef19b9359779.txt _site/
+          cp -R index.html blog assets robots.txt sitemap.xml llms.txt favicon.ico favicon.svg favicon-48.png favicon-96.png apple-touch-icon.png og.png umut-celik.jpg Umut_Celik_Resume.pdf pre.pdf ea8f0f8641dd7400a340ef19b9359779.txt _site/
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
